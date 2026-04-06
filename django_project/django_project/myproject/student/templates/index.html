@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en">
+{% load static %}
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>NestHub – Smart Apartment Management</title>
+<link href="https://fonts.googleapis.com/css2?family=Clash+Display:wght@400;500;600;700&family=Syne:wght@400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"/>
+<link rel="stylesheet" href="{% static 'style.css' %}"/>
+</head>
+<body>
+
+
+<div id="page-landing" class="page active">
+
+
+  <div class="bg-grid"></div>
+  <div class="bg-orb orb1"></div>
+  <div class="bg-orb orb2"></div>
+  <div class="bg-orb orb3"></div>
+
+  <nav class="land-nav">
+    <div class="logo-wrap">
+      <div class="logo-mark">
+        <span class="lm-inner">N</span>
+        <div class="lm-ring"></div>
+      </div>
+      <span class="brand-name">Nest<em>Hub</em></span>
+    </div>
+    <div class="nav-actions">
+      <button class="pill-btn outline" onclick="navigateTo('page-auth','login')">Sign In</button>
+      <button class="pill-btn solid" onclick="navigateTo('page-auth','signup')">Get Started →</button>
+    </div>
+  </nav>
+
+  <section class="hero-section">
+    <div class="hero-left">
+      <div class="hero-eyebrow">
+        <span class="pulse-dot"></span>
+        <span>4 Floors · 280 Rooms · Live Dashboard</span>
+      </div>
+      <h1 class="hero-title">
+        Manage Every<br/>
+        <span class="gradient-text">Apartment.</span><br/>
+        Effortlessly.
+      </h1>
+      <p class="hero-desc">NestHub brings your entire property — tenants, rents, complaints, and maintenance — into one intelligent dashboard. Built for modern property managers.</p>
+      <div class="hero-cta-group">
+        <button class="cta-main" onclick="navigateTo('page-auth','login')">
+          <span>Admin Dashboard</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+        <button class="cta-ghost" onclick="navigateTo('page-auth','login-tenant')">
+          Tenant Portal
+        </button>
+      </div>
+      <div class="hero-stats">
+        <div class="hstat"><span class="hnum">280</span><span class="hlbl">Total Rooms</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hnum">4</span><span class="hlbl">Floors</span></div>
+        <div class="hstat-div"></div>
+        <div class="hstat"><span class="hnum">100%</span><span class="hlbl">CRUD Ready</span></div>
+      </div>
+    </div>
+    <div class="hero-right">
+      <div class="hero-mockup">
+        <div class="mock-header">
+          <div class="mock-dots"><span></span><span></span><span></span></div>
+          <span class="mock-url">nesthub.app/admin</span>
+        </div>
+        <div class="mock-body">
+          <div class="mock-sidebar">
+            <div class="ms-item active">📊</div>
+            <div class="ms-item">🏠</div>
+            <div class="ms-item">👤</div>
+            <div class="ms-item">💳</div>
+            <div class="ms-item">🔧</div>
+          </div>
+          <div class="mock-main">
+            <div class="mock-stat-row">
+              <div class="mstat teal"><span class="mn">280</span><span class="ml">Units</span></div>
+              <div class="mstat green"><span class="mn">94%</span><span class="ml">Occupied</span></div>
+              <div class="mstat orange"><span class="mn">₹8L</span><span class="ml">Monthly</span></div>
+            </div>
+            <div class="mock-floors">
+              <div class="mf-item active">Floor 1 <span>70 rooms</span></div>
+              <div class="mf-item">Floor 2 <span>70 rooms</span></div>
+              <div class="mf-item">Floor 3 <span>70 rooms</span></div>
+              <div class="mf-item">Floor 4 <span>70 rooms</span></div>
+            </div>
+            <div class="mock-rooms">
+              <div class="mr active">101</div><div class="mr">102</div><div class="mr occ">103</div>
+              <div class="mr occ">104</div><div class="mr">105</div><div class="mr occ">106</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="float-card fc1">
+        <span class="fc-icon">✅</span>
+        <div><div class="fc-title">Rent Collected</div><div class="fc-val">₹14,000</div></div>
+      </div>
+      <div class="float-card fc2">
+        <span class="fc-icon">🔧</span>
+        <div><div class="fc-title">New Request</div><div class="fc-val">Room 304</div></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="scroll-hint" onclick="smoothScrollTo(document.querySelector('.features-section'))">
+    <span>Explore Features</span>
+    <div class="scroll-chevron"></div>
+  </div>
+
+  <section class="features-section" id="features">
+    <div class="features-header">
+      <div class="section-pill">✨ Features</div>
+      <h2 class="section-title">Everything you need,<br/><em>nothing you don't</em></h2>
+    </div>
+    <div class="feat-grid">
+      <div class="feat-card fc-big">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#0ea5a0,#06b6d4)">🏠</div>
+        <h3>Floor & Room Management</h3>
+        <p>Navigate 4 floors with 70 rooms each. Click any floor → see rooms → click room → full tenant profile. Complete CRUD on every record.</p>
+        <div class="feat-tag">280 rooms</div>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#f97316,#fb923c)">👤</div>
+        <h3>Tenant Profiles</h3>
+        <p>Complete records: name, contact, lease dates, rent amount, house type, and pending dues.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#8b5cf6,#a78bfa)">�</div>
+        <h3>Maintenance Tracking</h3>
+        <p>Track tenant issues, assign repairs, and resolve complaints with clear status updates.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#ef4444,#f87171)">📬</div>
+        <h3>Complaint System</h3>
+        <p>Tenants raise complaints. Admin resolves with one click. Floor & room-wise filtering.</p>
+      </div>
+      <div class="feat-card">
+        <div class="feat-icon" style="background:linear-gradient(135deg,#10b981,#34d399)">📊</div>
+        <h3>Live Analytics</h3>
+        <p>Occupancy rate, revenue trends, pending dues — all on the admin overview panel.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="land-footer">
+    <div class="logo-wrap">
+      <div class="logo-mark sm"><span class="lm-inner">N</span></div>
+      <span class="brand-name sm">Nest<em>Hub</em></span>
+    </div>
+    <p>© 2025 NestHub. Django + MySQL + Bootstrap. Built for smart property management.</p>
+  </footer>
+</div>
+
+
+<div id="page-auth" class="page">
+  <div class="auth-left">
+    <div class="auth-bg-pattern"></div>
+    <div class="auth-left-content">
+      <div class="logo-wrap" onclick="navigateTo('page-landing')" style="cursor:pointer">
+        <div class="logo-mark"><span class="lm-inner">N</span><div class="lm-ring"></div></div>
+        <span class="brand-name">Nest<em>Hub</em></span>
+      </div>
+      <div class="auth-left-body">
+        <h2>Smart Property<br/>Management</h2>
+        <p>Join 100+ tenants and admins managing apartments seamlessly on NestHub.</p>
+        <div class="auth-perks">
+          <div class="ap"><div class="ap-icon">🔐</div><span>Secure role-based access</span></div>
+          <div class="ap"><div class="ap-icon">⚡</div><span>Real-time complaint resolution</span></div>
+          <div class="ap"><div class="ap-icon">�️</div><span>Maintenance tracking</span></div>
+          <div class="ap"><div class="ap-icon">📱</div><span>Works on all devices</span></div>
+        </div>
+      </div>
+      <div class="auth-left-footer">© 2025 NestHub · All rights reserved</div>
+    </div>
+  </div>
+
+  <div class="auth-right">
+    <button class="back-btn" onclick="navigateTo('page-landing')">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      Back to Home
+    </button>
+
+    <!-- LOGIN FORM -->
+    <div class="auth-form" id="form-login">
+      <div class="form-head">
+        <h3>Welcome back 👋</h3>
+        <p>Sign in to your NestHub account</p>
+      </div>
+
+      <div class="role-selector">
+        <button class="role-btn active" id="rbtn-admin" onclick="setRole('admin')">
+          <span class="rb-icon">👨‍💼</span>
+          <span class="rb-label">Admin</span>
+        </button>
+        <button class="role-btn" id="rbtn-tenant" onclick="setRole('tenant')">
+          <span class="rb-icon">🏠</span>
+          <span class="rb-label">Tenant</span>
+        </button>
+      </div>
+
+      <div class="error-banner" id="login-error">❌ Invalid credentials. Please try again.</div>
+
+      <form method="POST" action="/api/login/" onsubmit="doLogin(event)">
+        {% csrf_token %}
+        <div class="field-group">
+          <label>Username / Email</label>
+          <div class="field-wrap">
+            <span class="field-icon">👤</span>
+            <input type="text" id="login-user" name="username" placeholder="Enter your username"/>
+          </div>
+        </div>
+        <div class="field-group">
+          <label>Password</label>
+          <div class="field-wrap">
+            <span class="field-icon">🔒</span>
+            <input type="password" id="login-pass" name="password" placeholder="Enter your password"/>
+            <button type="button" class="eye-toggle" onclick="togglePass('login-pass',this)">👁</button>
+          </div>
+        </div>
+
+        <button type="submit" class="auth-submit-btn" id="login-btn">
+          <span>Sign In</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </button>
+      </form>
+
+      <div class="demo-creds">
+        <span class="dc-label">Demo Credentials</span>
+        <div class="dc-row">
+          <button onclick="fillCreds('admin','admin123')">Admin: admin / admin123</button>
+          <button onclick="fillCreds('tenant','tenant123')">Tenant: tenant / tenant123</button>
+        </div>
+      </div>
+
+      <div class="auth-switch">
+        Don't have an account? <a onclick="switchForm('signup')">Sign Up</a>
+      </div>
+    </div>
+
+   
+    <div class="auth-form hidden" id="form-signup">
+      <div class="form-head">
+        <h3>Create Account ✨</h3>
+        <p>Join NestHub — fill in your details below</p>
+      </div>
+
+      <div class="role-selector">
+        <button class="role-btn active" id="srbtn-admin" onclick="setSignupRole('admin')" type="button">
+          <span class="rb-icon">👨‍💼</span>
+          <span class="rb-label">Admin</span>
+        </button>
+        <button class="role-btn" id="srbtn-tenant" onclick="setSignupRole('tenant')" type="button">
+          <span class="rb-icon">🏠</span>
+          <span class="rb-label">Tenant</span>
+        </button>
+      </div>
+
+      <div class="field-row">
+        <div class="field-group">
+          <label>Full Name</label>
+          <div class="field-wrap">
+            <span class="field-icon">✏️</span>
+            <input type="text" id="signup-name" placeholder="John Doe"/>
+          </div>
+        </div>
+        <div class="field-group">
+          <label>Mobile No.</label>
+          <div class="field-wrap">
+            <span class="field-icon">📱</span>
+            <input type="tel" id="signup-phone" placeholder="+91 9000000000"/>
+          </div>
+        </div>
+      </div>
+      <div class="field-group">
+        <label>Email Address</label>
+        <div class="field-wrap">
+          <span class="field-icon">📧</span>
+          <input type="email" id="signup-email" placeholder="john@email.com"/>
+        </div>
+      </div>
+      <div class="field-row" id="su-tenant-fields" style="display: none;">
+        <div class="field-group">
+          <label>Floor No.</label>
+          <div class="field-wrap">
+            <span class="field-icon">🏢</span>
+            <input type="number" id="signup-floor" placeholder="1–4" min="1" max="4"/>
+          </div>
+        </div>
+        <div class="field-group">
+          <label>Room No.</label>
+          <div class="field-wrap">
+            <span class="field-icon">🚪</span>
+            <input type="text" id="signup-room" placeholder="101"/>
+          </div>
+        </div>
+      </div>
+      <div class="field-group">
+        <label>Username</label>
+        <div class="field-wrap">
+          <span class="field-icon">👤</span>
+          <input type="text" id="signup-user" placeholder="Choose a username"/>
+        </div>
+      </div>
+      <div class="field-group">
+        <label>Password</label>
+        <div class="field-wrap">
+          <span class="field-icon">🔒</span>
+          <input type="password" id="signup-pass" placeholder="Create a strong password"/>
+          <button type="button" class="eye-toggle" onclick="togglePass('signup-pass',this)">👁</button>
+        </div>
+      </div>
+
+      <div class="error-banner" id="signup-error" style="display: none;">❌ Signup failed. Please try again.</div>
+
+      <button class="auth-submit-btn" id="signup-btn" onclick="doSignup()">
+        <span>Create Account</span>
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+
+      <div class="auth-switch">
+        Already have an account? <a onclick="switchForm('login')" style="cursor:pointer;">Sign In</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+<div id="page-admin" class="page">
+
+  <aside class="sidebar" id="admin-sidebar">
+    <div class="sb-logo">
+      <div class="logo-mark sm"><span class="lm-inner">N</span></div>
+      <span class="brand-name sm">Nest<em>Hub</em></span>
+    </div>
+    <div class="sb-role-badge">Admin Panel</div>
+    <nav class="sb-nav">
+      <a class="nav-item active" onclick="adminNav('overview',this)" href="#">
+        <span class="ni-icon">📊</span><span>Overview</span>
+      </a>
+      <a class="nav-item" onclick="adminNav('floors',this)" href="#">
+        <span class="ni-icon">🏢</span><span>Floors & Rooms</span>
+      </a>
+      <a class="nav-item" onclick="adminNav('tenants',this)" href="#">
+        <span class="ni-icon">👤</span><span>Tenants</span>
+      </a>
+      <a class="nav-item" onclick="adminNav('complaints',this)" href="#">
+        <span class="ni-icon">🔧</span><span>Complaints</span>
+        <span id="sidebar-complaint-badge" class="nb-badge" style="display:none;">0</span>
+      </a>
+      <a class="nav-item" onclick="adminNav('notices',this)" href="#">
+        <span class="ni-icon">📢</span><span>Notices</span>
+      </a>
+    </nav>
+    <div class="sb-footer">
+      <div class="user-chip">
+        <div class="user-av" style="background:linear-gradient(135deg,#0ea5a0,#06b6d4)">A</div>
+        <div class="user-info">
+          <div class="un">Admin User</div>
+          <div class="ue">admin@nesthub.com</div>
+        </div>
+      </div>
+      <button class="logout-btn" onclick="doLogout()">🚪 Logout</button>
+    </div>
+  </aside>
+
+  <main class="dash-main" id="admin-main">
+
+
+    <div class="admin-hero-wrap" id="admin-hero">
+      <div class="admin-hero">
+        <div class="ah-content">
+          <div class="ah-tag">🌅 Good Morning</div>
+          <h1 class="ah-title">Welcome back,<br/><span>Admin</span> 👋</h1>
+          <p class="ah-desc">Your property is running at <strong>93.7%</strong> occupancy. You have <strong>4 open complaints</strong> and <strong>2 active maintenance requests</strong> today.</p>
+          <button class="ah-scroll-btn" onclick="adminNav('overview',null)">
+            <span>Go to Dashboard</span>
+            <div class="ah-arrow">↓</div>
+          </button>
+        </div>
+        <div class="ah-visual">
+          <div class="ah-ring-chart">
+            <svg viewBox="0 0 120 120" class="ring-svg">
+              <circle cx="60" cy="60" r="50" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="12"/>
+              <circle cx="60" cy="60" r="50" fill="none" stroke="#0ea5a0" stroke-width="12" stroke-dasharray="295 314" stroke-linecap="round" transform="rotate(-90 60 60)"/>
+            </svg>
+            <div class="ring-label"><span class="rl-num">93.7%</span><span class="rl-sub">Occupied</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PANELS -->
+    <div class="panels-wrap">
+
+      <!-- OVERVIEW PANEL -->
+      <div class="panel active" id="panel-overview">
+        <div class="panel-topbar">
+          <div class="ptb-left">
+            <h2>Overview</h2>
+            <p>Your property at a glance</p>
+          </div>
+          <div class="ptb-right">
+            <button class="icon-btn" onclick="openModal('modal-add-unit')">+ Add Unit</button>
+          </div>
+        </div>
+
+        <div class="kpi-grid">
+          <div class="kpi-card" style="--accent:#0ea5a0">
+            <div class="kpi-icon">🏠</div>
+            <div class="kpi-body">
+              <div class="kpi-num" data-count="280">0</div>
+              <div class="kpi-lbl">Total Units</div>
+              <div class="kpi-trend up">↑ 4 floors · 70 rooms each</div>
+            </div>
+          </div>
+          <div class="kpi-card" style="--accent:#10b981">
+            <div class="kpi-icon">✅</div>
+            <div class="kpi-body">
+              <div class="kpi-num" data-count="263">0</div>
+              <div class="kpi-lbl">Occupied</div>
+              <div class="kpi-trend up">↑ 93.7% occupancy rate</div>
+            </div>
+          </div>
+          <div class="kpi-card" style="--accent:#f97316">
+            <div class="kpi-icon">💰</div>
+            <div class="kpi-body">
+              <div class="kpi-num">₹8.2L</div>
+              <div class="kpi-lbl">Monthly Revenue</div>
+              <div class="kpi-trend up">↑ 8% vs last month</div>
+            </div>
+          </div>
+          <div class="kpi-card" style="--accent:#ef4444">
+            <div class="kpi-icon">🔧</div>
+            <div class="kpi-body">
+              <div class="kpi-num" data-count="4">0</div>
+              <div class="kpi-lbl">Open Complaints</div>
+              <div class="kpi-trend down">2 urgent · 2 pending</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="overview-split">
+          
+          <div class="card">
+            <div class="card-hd">
+              <div>
+                <div class="card-title">Recent Activity</div>
+                <div class="card-sub">Latest maintenance and tenant updates</div>
+              </div>
+            </div>
+            <div class="activity-list">
+              <div class="act-item complaint">
+                <div class="act-icon">📬</div>
+                <div class="act-body">
+                  <div class="act-name">Sara Khan · Room 501</div>
+                  <div class="act-sub">New complaint submitted · AC not cooling</div>
+                </div>
+                <span class="badge orange">Open</span>
+              </div>
+              <div class="act-item paid">
+                <div class="act-icon">✅</div>
+                <div class="act-body">
+                  <div class="act-name">Raj Kumar · Room 201</div>
+                  <div class="act-sub">Maintenance completed · Electrical</div>
+                </div>
+                <span class="badge green">Resolved</span>
+              </div>
+              <div class="act-item complaint">
+                <div class="act-icon">🔧</div>
+                <div class="act-body">
+                  <div class="act-name">Room 203 · Water Leak</div>
+                  <div class="act-sub">New complaint assigned · Urgent</div>
+                </div>
+                <span class="badge red">Urgent</span>
+              </div>
+              <div class="act-item paid">
+                <div class="act-icon">🛠️</div>
+                <div class="act-body">
+                  <div class="act-name">Room 402 · AC not working</div>
+                  <div class="act-sub">Submitted Apr 1</div>
+                </div>
+                <span class="badge orange">Pending</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- RIGHT: Complaints Quick View -->
+          <div class="card">
+            <div class="card-hd">
+              <div>
+                <div class="card-title">Complaints</div>
+                <div class="card-sub">Pending resolution</div>
+              </div>
+              <button class="text-btn" onclick="adminNav('complaints',null)">View All →</button>
+            </div>
+            <div class="complaint-quick-list" id="overview-complaints">
+           
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="panel" id="panel-floors">
+        <div class="panel-topbar">
+          <div class="ptb-left"><h2>Floors & Rooms</h2><p>Click a floor → select room → view tenant</p></div>
+        </div>
+        <div class="floors-rooms-layout">
+      
+          <div class="floor-list-col">
+            <div class="col-head">Floors</div>
+            <div class="floor-items" id="floor-list">
+             
+            </div>
+          </div>
+         
+          <div class="rooms-panel" id="rooms-panel">
+            <div class="rooms-top-split">
+              <div class="rooms-grid-wrap">
+                <div class="rg-head" id="rg-head">Select a floor to view rooms</div>
+                <div class="rooms-grid" id="rooms-grid">
+                  <div class="empty-state">
+                    <div class="es-icon">🏢</div>
+                    <div class="es-text">Select a floor from the left</div>
+                  </div>
+                </div>
+              </div>
+              <div class="complaint-col">
+                <div class="col-head">Complaints <span id="complaint-count-badge" class="nb-badge" style="position:relative;top:0;right:0;display:inline-flex">4</span></div>
+                <div class="complaint-feed" id="complaint-feed">
+                  <!-- Rendered by JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="panel" id="panel-tenant-detail">
+        <div class="panel-topbar">
+          <div class="ptb-left">
+            <button class="back-nav-btn" onclick="adminNav('floors',null)">← Back to Floors</button>
+            <h2 id="td-room-title">Tenant Details</h2>
+          </div>
+          <div class="ptb-right">
+            <button class="icon-btn danger" onclick="openModal('modal-delete-tenant')">Delete Tenant</button>
+            <button class="icon-btn" onclick="openModal('modal-edit-tenant')">✏️ Edit</button>
+          </div>
+        </div>
+        <div class="tenant-detail-layout">
+          
+          <div class="td-profile-card">
+            <div class="td-avatar-section">
+              <div class="td-avatar" id="td-avatar">JD</div>
+              <div class="td-basic">
+                <div class="td-name" id="td-name">John Doe</div>
+                <div class="td-unit" id="td-unit">Room 301 · Floor 3</div>
+                <span class="badge green" id="td-status-badge">Active</span>
+              </div>
+            </div>
+            <div class="td-info-grid">
+              <div class="td-info-item">
+                <div class="tdi-label">Mobile</div>
+                <div class="tdi-val" id="td-phone">+91 9876543210</div>
+              </div>
+              <div class="td-info-item">
+                <div class="tdi-label">Email</div>
+                <div class="tdi-val" id="td-email">john@email.com</div>
+              </div>
+              <div class="td-info-item">
+                <div class="tdi-label">House Type</div>
+                <div class="tdi-val" id="td-type">2BHK</div>
+              </div>
+              <div class="td-info-item">
+                <div class="tdi-label">Area</div>
+                <div class="tdi-val" id="td-area">980 sq ft</div>
+              </div>
+              <div class="td-info-item">
+                <div class="tdi-label">Monthly Rent</div>
+                <div class="tdi-val accent" id="td-rent">₹14,000</div>
+              </div>
+              <div class="td-info-item">
+                <div class="tdi-label">Ownership</div>
+                <div class="tdi-val" id="td-ownership">Rental</div>
+              </div>
+              <div class="td-info-item">
+                <div class="tdi-label">Lease Start</div>
+                <div class="tdi-val" id="td-lease-start">Jan 1, 2025</div>
+              </div>
+              <div class="td-info-item">
+                <div class="tdi-label">Lease End</div>
+                <div class="tdi-val" id="td-lease-end">Dec 31, 2025</div>
+              </div>
+            </div>
+          </div>
+
+
+            
+            <div class="card" style="margin-top:20px">
+              <div class="card-hd">
+                <div class="card-title">Complaints from this Room</div>
+              </div>
+              <div class="td-complaints" id="td-complaints-list">
+                <div class="cq-item urgent">
+                  <div class="cq-icon">🔧</div>
+                  <div class="cq-body">
+                    <div class="cq-issue">AC not cooling</div>
+                    <div class="cq-sub">Submitted Apr 1</div>
+                  </div>
+                  <button class="resolve-btn" onclick="resolveComplaint(this)">✓ Resolve</button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="panel" id="panel-tenants">
+        <div class="panel-topbar">
+          <div class="ptb-left"><h2>All Tenants</h2><p>Manage tenant records</p></div>
+          <div class="ptb-right">
+            <div class="search-wrap"><span>🔍</span><input type="text" placeholder="Search by name, room…" oninput="filterTenants(this.value)"/></div>
+            <button class="icon-btn" onclick="triggerTenantImport()">📁 Upload Excel</button>
+            <input id="tenant-import-file" type="file" accept=".xlsx,.xls" style="display:none" onchange="handleTenantImportFile(event)" />
+            <button class="icon-btn" onclick="openModal('modal-add-tenant')">+ Add Tenant</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Tenant</th><th>Room</th><th>Floor</th><th>Type</th><th>Rent</th><th>Lease End</th><th>Status</th><th>Actions</th></tr></thead>
+              <tbody id="tenant-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="panel" id="panel-complaints">
+        <div class="panel-topbar">
+          <div class="ptb-left"><h2>All Complaints</h2><p>Priority & time-wise management</p></div>
+          <div class="ptb-right">
+            <select class="filter-select" id="time-filter" onchange="filterComplaints()">
+              <option value="all">All Time</option>
+              <option value="today">Today</option>
+              <option value="week">This Week</option>
+              <option value="month">This Month</option>
+            </select>
+            <select class="filter-select" id="floor-filter" onchange="filterComplaints()">
+              <option value="">All Floors</option>
+              <option value="1">Floor 1</option>
+              <option value="2">Floor 2</option>
+              <option value="3">Floor 3</option>
+              <option value="4">Floor 4</option>
+            </select>
+          </div>
+        </div>
+        <div class="card">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Room</th><th>Floor</th><th>Tenant</th><th>Issue</th><th>Submitted</th><th>Priority</th><th>Status</th><th>Action</th></tr></thead>
+              <tbody id="complaint-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="panel" id="panel-notices">
+        <div class="panel-topbar">
+          <div class="ptb-left"><h2>Notices</h2><p>Announcements to tenants</p></div>
+          <div class="ptb-right"><button class="icon-btn" onclick="openModal('modal-post-notice')">+ Post Notice</button></div>
+        </div>
+        <div class="card">
+          <div class="notice-list" id="admin-notice-list"></div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+
+<div id="page-tenant" class="page">
+
+  <aside class="sidebar tenant-sidebar">
+    <div class="sb-logo">
+      <div class="logo-mark sm"><span class="lm-inner">N</span></div>
+      <span class="brand-name sm">Nest<em>Hub</em></span>
+    </div>
+    <div class="sb-role-badge" style="background:rgba(249,115,22,.2);color:#fb923c">Tenant Portal</div>
+    <nav class="sb-nav">
+      <a class="nav-item active" onclick="tenantNav('home',this)" href="#"><span class="ni-icon">🏠</span><span>My Home</span></a>
+      <a class="nav-item" onclick="tenantNav('maintenance',this)" href="#"><span class="ni-icon">🔧</span><span>Maintenance</span></a>
+      <a class="nav-item" onclick="tenantNav('notices',this)" href="#"><span class="ni-icon">📢</span><span>Notices</span></a>
+    </nav>
+    <div class="sb-footer">
+      <div class="user-chip">
+        <div class="user-av" style="background:linear-gradient(135deg,#f97316,#fb923c)">JD</div>
+        <div class="user-info">
+          <div class="un">John Doe</div>
+          <div class="ue">Room 301 · Floor 3</div>
+        </div>
+      </div>
+      <button class="logout-btn" onclick="doLogout()">🚪 Logout</button>
+    </div>
+  </aside>
+
+  <main class="dash-main">
+
+    
+    <div class="tenant-hero-wrap" id="tenant-hero">
+      <div class="tenant-hero">
+        <div class="th-content">
+          <div class="th-greeting">🌟 Welcome home!</div>
+          <h1>Hello, <span>John</span> 👋</h1>
+          <p>Room 301 · Floor 3 · 2BHK · Sunrise Towers</p>
+          <button class="ah-scroll-btn" onclick="tenantNav('home',null)">
+            <span>View My Dashboard</span>
+            <div class="ah-arrow">↓</div>
+          </button>
+        </div>
+        <div class="th-visual">
+          <div class="th-house-icon">🏠</div>
+          <div class="th-badge">Your Rent: ₹14,000/mo</div>
+        </div>
+      </div>
+    </div>
+
+    <div class="panels-wrap">
+
+      
+      <div class="panel active" id="tpanel-home">
+        <div class="panel-topbar">
+          <div class="ptb-left"><h2>My Dashboard</h2><p>Welcome back, John Doe</p></div>
+        </div>
+
+        <div class="tenant-home-top">
+         
+          <div class="apt-info-hero">
+            <div class="aih-badge">YOUR APARTMENT</div>
+            <div class="aih-room">Room 301</div>
+            <div class="aih-detail">Floor 3 · 2BHK · 980 sq ft · Sunrise Towers</div>
+            <div class="aih-meta-row">
+              <div class="aih-meta-item"><div class="aih-label">Monthly Rent</div><div class="aih-val">₹14,000</div></div>
+              <div class="aih-meta-item"><div class="aih-label">Lease Start</div><div class="aih-val">Jan 1, 2025</div></div>
+              <div class="aih-meta-item"><div class="aih-label">Lease End</div><div class="aih-val">Dec 31, 2025</div></div>
+              <div class="aih-meta-item"><div class="aih-label">Status</div><div class="aih-val" style="color:#10b981">Active ✓</div></div>
+            </div>
+          </div>
+
+      
+          <div class="due-card-tenant">
+            <div class="dc-top">
+              <div class="dct-label">Rent Due</div>
+              <div class="dct-amount">₹14,000</div>
+              <div class="dct-month">April 2025</div>
+              <div class="dct-warning">⚠️ Due by April 5, 2025</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="tenant-bottom-split">
+         
+          <div class="card">
+            <div class="card-hd">
+              <div class="card-title">Recent Activity</div>
+              <div class="card-sub">Latest complaint and maintenance updates</div>
+            </div>
+            <div class="activity-list">
+              <div class="act-item complaint">
+                <div class="act-icon">📬</div>
+                <div class="act-body"><div class="act-name">AC not cooling</div><div class="act-sub">Submitted Apr 1 · Pending</div></div>
+                <span class="badge orange">Open</span>
+              </div>
+              <div class="act-item paid">
+                <div class="act-icon">✅</div>
+                <div class="act-body"><div class="act-name">Tap leaking</div><div class="act-sub">Resolved Mar 20</div></div>
+                <span class="badge green">Resolved</span>
+              </div>
+              <div class="act-item complaint">
+                <div class="act-icon">🔧</div>
+                <div class="act-body"><div class="act-name">Water pressure issue</div><div class="act-sub">Raised Mar 28 · In progress</div></div>
+                <span class="badge orange">In Progress</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="card complaint-card-tenant">
+            <div class="card-hd">
+              <div><div class="card-title">📬 Complaint Box</div><div class="card-sub">Send a complaint to admin</div></div>
+            </div>
+            <div class="complaint-form-mini">
+              <div class="field-group" style="margin-bottom:12px">
+                <input type="text" placeholder="Brief issue title (e.g. AC not working)" class="mini-input"/>
+              </div>
+              <div class="field-group" style="margin-bottom:12px">
+                <select class="mini-input">
+                  <option>Category: Plumbing</option>
+                  <option>Category: Electrical</option>
+                  <option>Category: Carpentry</option>
+                  <option>Category: Other</option>
+                </select>
+              </div>
+              <div class="field-group" style="margin-bottom:12px">
+                <select class="mini-input">
+                  <option>Priority: Low</option>
+                  <option>Priority: Medium</option>
+                  <option>Priority: High (Urgent)</option>
+                </select>
+              </div>
+              <textarea class="mini-textarea" placeholder="Describe the problem in detail…"></textarea>
+              <button class="submit-complaint-btn" onclick="submitComplaint()">
+                📨 Submit Complaint
+              </button>
+            </div>
+            <div class="my-complaints">
+              <div class="mc-head">My Open Complaints</div>
+              <div class="mc-item pending">
+                <div class="mc-icon">❄️</div>
+                <div><div class="mc-issue">AC not cooling</div><div class="mc-sub">Submitted Apr 1 · Pending</div></div>
+                <span class="badge orange">Pending</span>
+              </div>
+              <div class="mc-item resolved">
+                <div class="mc-icon">🔧</div>
+                <div><div class="mc-issue">Tap leaking</div><div class="mc-sub">Resolved Mar 20</div></div>
+                <span class="badge green">Done</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="panel" id="tpanel-maintenance">
+        <div class="panel-topbar">
+          <div class="ptb-left"><h2>Maintenance Requests</h2><p>Your submitted complaints</p></div>
+          <button class="icon-btn" onclick="openModal('modal-new-complaint')">+ New Request</button>
+        </div>
+        <div class="card">
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Issue</th><th>Category</th><th>Submitted</th><th>Priority</th><th>Status</th></tr></thead>
+              <tbody>
+                <tr><td class="td-bold">AC not cooling</td><td>Electrical</td><td>Apr 1, 2025</td><td><span class="badge orange">Medium</span></td><td><span class="badge orange">Pending</span></td></tr>
+                <tr><td class="td-bold">Tap leaking</td><td>Plumbing</td><td>Mar 18, 2025</td><td><span class="badge blue">Low</span></td><td><span class="badge green">Resolved</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      
+      <div class="panel" id="tpanel-notices">
+        <div class="panel-topbar">
+          <div class="ptb-left"><h2>Notices</h2><p>Announcements from management</p></div>
+        </div>
+        <div class="card">
+          <div class="notice-list" id="tenant-notice-list"></div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+</div>
+
+
+
+
+<div class="modal-overlay" id="modal-add-unit">
+  <div class="modal-box">
+    <div class="modal-hd"><div class="modal-title">Add New Unit</div><button class="modal-close" onclick="closeModal('modal-add-unit')">✕</button></div>
+    <div class="modal-bd">
+      <div class="mf-row">
+        <div class="field-group"><label>Unit Number</label><input class="modal-input" type="text" placeholder="e.g. 301"/></div>
+        <div class="field-group"><label>Floor</label><input class="modal-input" type="number" placeholder="1–4"/></div>
+      </div>
+      <div class="mf-row">
+        <div class="field-group"><label>Type</label>
+          <select class="modal-input"><option>2BHK</option><option>3BHK</option></select>
+        </div>
+        <div class="field-group"><label>Area (sq ft)</label><input class="modal-input" type="number" placeholder="980"/></div>
+      </div>
+      <div class="field-group"><label>Monthly Rent (₹)</label><input class="modal-input" type="number" placeholder="14000"/></div>
+      <div class="field-group"><label>Status</label>
+        <select class="modal-input"><option>Vacant</option><option>Occupied</option></select>
+      </div>
+    </div>
+    <div class="modal-ft">
+      <button class="pill-btn outline" onclick="closeModal('modal-add-unit')">Cancel</button>
+      <button class="pill-btn solid" onclick="closeModal('modal-add-unit')">Save Unit</button>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal-overlay" id="modal-add-tenant">
+  <div class="modal-box">
+    <div class="modal-hd"><div class="modal-title">Add New Tenant</div><button class="modal-close" onclick="closeModal('modal-add-tenant')">✕</button></div>
+    <div class="modal-bd">
+      <div class="mf-row">
+        <div class="field-group"><label>Full Name</label><input class="modal-input" type="text" placeholder="John Doe"/></div>
+        <div class="field-group"><label>Mobile</label><input class="modal-input" type="tel" placeholder="+91 9000000000"/></div>
+      </div>
+      <div class="field-group"><label>Email</label><input class="modal-input" type="email" placeholder="john@email.com"/></div>
+      <div class="mf-row">
+        <div class="field-group"><label>Floor</label><input class="modal-input" type="number" placeholder="1–4"/></div>
+        <div class="field-group"><label>Room No.</label><input class="modal-input" type="text" placeholder="301"/></div>
+      </div>
+      <div class="mf-row">
+        <div class="field-group"><label>House Type</label>
+          <select class="modal-input"><option>2BHK</option><option>3BHK</option></select>
+        </div>
+        <div class="field-group"><label>Ownership</label>
+          <select class="modal-input"><option>Rental</option><option>Lease</option></select>
+        </div>
+      </div>
+      <div class="mf-row">
+        <div class="field-group"><label>Lease Start</label><input class="modal-input" type="date"/></div>
+        <div class="field-group"><label>Lease End</label><input class="modal-input" type="date"/></div>
+      </div>
+      <div class="field-group"><label>Monthly Rent (₹)</label><input class="modal-input" type="number" placeholder="14000"/></div>
+    </div>
+    <div class="modal-ft">
+      <button class="pill-btn outline" onclick="closeModal('modal-add-tenant')">Cancel</button>
+      <button class="pill-btn solid" onclick="closeModal('modal-add-tenant')">Save Tenant</button>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal-overlay" id="modal-edit-tenant">
+  <div class="modal-box">
+    <div class="modal-hd"><div class="modal-title">✏️ Edit Tenant</div><button class="modal-close" onclick="closeModal('modal-edit-tenant')">✕</button></div>
+    <div class="modal-bd">
+      <div class="mf-row">
+        <div class="field-group"><label>Full Name</label><input class="modal-input" type="text" value="John Doe"/></div>
+        <div class="field-group"><label>Mobile</label><input class="modal-input" type="tel" value="+91 9876543210"/></div>
+      </div>
+      <div class="field-group"><label>Email</label><input class="modal-input" type="email" value="john@email.com"/></div>
+      <div class="field-group"><label>Monthly Rent (₹)</label><input class="modal-input" type="number" value="14000"/></div>
+    </div>
+    <div class="modal-ft">
+      <button class="pill-btn outline" onclick="closeModal('modal-edit-tenant')">Cancel</button>
+      <button class="pill-btn solid" onclick="closeModal('modal-edit-tenant')">Update</button>
+    </div>
+  </div>
+</div>
+
+
+<div class="modal-overlay" id="modal-delete-tenant">
+  <div class="modal-box sm-modal">
+    <div class="modal-hd"><div class="modal-title" style="color:#ef4444">⚠️ Delete Tenant</div><button class="modal-close" onclick="closeModal('modal-delete-tenant')">✕</button></div>
+    <div class="modal-bd">
+      <p style="color:var(--slate);font-size:15px;line-height:1.6">Are you sure you want to delete this tenant record? This action cannot be undone. All complaint history and tenant details will also be removed.</p>
+    </div>
+    <div class="modal-ft">
+      <button class="pill-btn outline" onclick="closeModal('modal-delete-tenant')">Cancel</button>
+      <button class="pill-btn danger" onclick="closeModal('modal-delete-tenant')">Yes, Delete</button>
+    </div>
+  </div>
+</div>
+
+
+
+<div class="modal-overlay" id="modal-post-notice">
+  <div class="modal-box">
+    <div class="modal-hd"><div class="modal-title">Post Notice</div><button class="modal-close" onclick="closeModal('modal-post-notice')">✕</button></div>
+    <div class="modal-bd">
+      <div class="field-group"><label>Notice Title</label><input class="modal-input" type="text" placeholder="e.g. Water Supply Interruption"/></div>
+      <div class="field-group"><label>Message</label><textarea class="modal-textarea" placeholder="Write the full notice here…"></textarea></div>
+      <div class="mf-row">
+        <div class="field-group"><label>Target</label>
+          <select class="modal-input"><option>All Tenants</option><option>Floor 1</option><option>Floor 2</option><option>Floor 3</option><option>Floor 4</option></select>
+        </div>
+        <div class="field-group"><label>Type</label>
+          <select class="modal-input"><option>Info</option><option>Warning</option><option>Urgent</option></select>
+        </div>
+      </div>
+    </div>
+    <div class="modal-ft">
+      <button class="pill-btn outline" onclick="closeModal('modal-post-notice')">Cancel</button>
+      <button class="pill-btn solid" onclick="closeModal('modal-post-notice')">Post Notice</button>
+    </div>
+  </div>
+</div>
+
+
+
+
+<div class="modal-overlay" id="modal-new-complaint">
+  <div class="modal-box">
+    <div class="modal-hd"><div class="modal-title">🔧 New Complaint Request</div><button class="modal-close" onclick="closeModal('modal-new-complaint')">✕</button></div>
+    <div class="modal-bd">
+      <div class="field-group"><label>Issue Title</label><input id="complaint-title" class="modal-input" type="text" placeholder="Brief description of the problem"/></div>
+      <div class="mf-row">
+        <div class="field-group"><label>Priority</label>
+          <select id="complaint-priority" class="modal-input"><option value="low">Low</option><option value="medium" selected>Medium</option><option value="high">High (Urgent)</option></select>
+        </div>
+      </div>
+      <div class="field-group"><label>Description</label><textarea id="complaint-description" class="modal-textarea" placeholder="Describe the problem in detail…"></textarea></div>
+    </div>
+    <div class="modal-ft">
+      <button class="pill-btn outline" onclick="closeModal('modal-new-complaint')">Cancel</button>
+      <button class="pill-btn solid" onclick="submitComplaintForm()">Submit Request</button>
+    </div>
+  </div>
+</div>
+
+
+<div class="toast" id="toast"></div>
+
+<script src="{% static 'app.js' %}"></script>
+</body>
+</html>
